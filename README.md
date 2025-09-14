@@ -1,12 +1,87 @@
-# React + Vite
+# Guz Wallet
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, secure, and interactive **Solana wallet** built with **React**. This project demonstrates wallet connection, SOL balance display, airdrop requests, token transfers, and message signing using Solana's devnet.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- Connect to a Solana wallet
+- Display wallet address and SOL balance
+- Request airdrops on devnet
+- Send SOL to other wallets
+- Sign messages to verify wallet ownership
+- Responsive, Minimalistic, UI design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+
+- **React** for frontend
+- **Tailwind CSS** for styling
+- **Solana Web3.js** for blockchain interactions
+
+---
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Devrikh/guzWalletAdapter.git
+cd guzupuzu-wallet
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Run the project:
+
+```bash
+npm run dev
+```
+
+The app should now be running at `https://guz-wallet-adapter.vercel.app/`.
+
+---
+
+## Project Structure
+
+```
+guzupuzu-wallet/
+│
+├─ public/                # Static assets
+├─ src/
+│  ├─ components/         # React components
+│  ├─ App.jsx             # Main App component
+│  └─ index.jsx           # Entry point
+│  
+└─ package.json
+```
+
+---
+
+## Usage
+
+- **Connect Wallet:** Click the “Connect Wallet” button to link your Solana wallet.
+- **Request Airdrop:** Get test SOL from Solana devnet.
+- **Send Tokens:** Transfer SOL to another wallet.
+- **Check Balance:** Refresh and view wallet balance.
+- **Sign Message:** Prove wallet ownership with cryptographic signing.
+
+---
+
+## Contributing
+
+Contributions are welcome!  
+Please fork the repository, make your changes, and submit a pull request.
+
+
+---
+
+## Links
+
+- [GitHub Repository](https://github.com/Devrikh/guzWalletAdapter)
