@@ -4,6 +4,14 @@ A simple, secure, and interactive **Solana wallet** built with **React**. This p
 
 ---
 
+## Link
+
+ - [https://guz-wallet-adapter.vercel.app/](https://guz-wallet-adapter.vercel.app/)
+
+
+
+---
+
 ## Features
 
 - Connect to a Solana wallet
@@ -44,7 +52,7 @@ npm install
 npm run dev
 ```
 
-The app should now be running at `https://guz-wallet-adapter.vercel.app/`.
+The app should now be running at `htttp://localhost:5173/`.
 
 ---
 
